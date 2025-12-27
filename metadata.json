@@ -1,0 +1,8 @@
+{
+  "name": "Guru Jambheshwar Hospital Agroha",
+  "description": "A modern, professional multispeciality hospital website specialized in Urology and Gynaecology, featuring 3D Ultrasound, AI Health Assistant, and expert doctors.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
